@@ -1,0 +1,8 @@
+{
+  "name": "SAMIM CHICKEN CENTER",
+  "description": "বিশ্বাসের সঙ্গে মানসম্মত পোল্ট্রি, কক ও দেশি মুরগি সরবরাহকারী প্রতিষ্ঠান — পাইকারি, খুচরা, অনুষ্ঠান বাড়ি, বিয়ে বাড়ি, হোটেল ও দোকানে নিয়মিত সরবরাহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
